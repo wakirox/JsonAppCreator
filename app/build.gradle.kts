@@ -267,7 +267,7 @@ dependencies {
     implementation("androidx.core:core-ktx:1.19.1")
     implementation("androidx.activity:activity-compose:1.13.0")
 
-    val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
+    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
     implementation(composeBom)
     testImplementation(composeBom)
     debugImplementation(composeBom)
@@ -276,7 +276,7 @@ dependencies {
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.compose.material:material-icons-core")
     // 1.5 makes Material 3 Expressive (MaterialExpressiveTheme, MotionScheme) public; 1.4 keeps it internal.
-    implementation("androidx.compose.material3:material3:1.5.0-beta02")
+    implementation("androidx.compose.material3:material3:1.6.0-alpha01")
 
     implementation(platform("io.insert-koin:koin-bom:4.2.2"))
     implementation("io.insert-koin:koin-android")
@@ -284,20 +284,20 @@ dependencies {
     implementation("io.coil-kt.coil3:coil-network-okhttp:3.6.3")
     implementation("com.squareup.okhttp3:okhttp:5.5.1")
     // Only for ValidatorParityTest: the app validates with the multiplatform validator in :shared.
-    testImplementation("com.networknt:json-schema-validator:3.0.8")
-    testImplementation("com.fasterxml.jackson.core:jackson-databind:2.22.4")
+    testImplementation("com.networknt:json-schema-validator:3.0.9")
+    testImplementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
 
     testImplementation("junit:junit:4.13.2")
     testImplementation(platform("io.insert-koin:koin-bom:4.2.2"))
     testImplementation("io.insert-koin:koin-test-junit4")
-    testImplementation("org.robolectric:robolectric:4.17")
+    testImplementation("org.robolectric:robolectric:4.18.1")
     testImplementation("androidx.test:core-ktx:1.7.0")
     testImplementation("androidx.compose.ui:ui-test-junit4")
     testImplementation("com.squareup.okhttp3:mockwebserver:5.5.1")
     androidTestImplementation("androidx.test:runner:1.7.0")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.7.0")
     androidTestImplementation("androidx.test.ext:junit:1.3.0")
-    androidTestImplementation("androidx.test.uiautomator:uiautomator:2.4.0")
+    androidTestImplementation("androidx.test.uiautomator:uiautomator:2.4.1")
 
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
