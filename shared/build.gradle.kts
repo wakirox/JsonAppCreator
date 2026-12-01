@@ -29,26 +29,26 @@ kotlin {
     sourceSets {
         commonMain.dependencies {
             api("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
-            api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+            api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
             // JSON Schema draft 2020-12 in common code, on kotlinx.serialization (replaces networknt + Jackson).
             implementation("io.github.optimumcode:json-schema-validator:0.5.5")
             api("org.jetbrains.kotlinx:kotlinx-datetime:0.8.0")
-            api("io.ktor:ktor-client-core:3.6.0")
+            api("io.ktor:ktor-client-core:3.6.2")
             // The screens' state: multiplatform androidx ViewModels with SavedStateHandle, exposing StateFlows.
             api("androidx.lifecycle:lifecycle-viewmodel:2.10.0")
             api("androidx.lifecycle:lifecycle-viewmodel-savedstate:2.10.0")
         }
         androidMain.dependencies {
             // Ktor runs on the app's OkHttp client, which Coil shares for images.
-            api("io.ktor:ktor-client-okhttp:3.6.0")
+            api("io.ktor:ktor-client-okhttp:3.6.2")
         }
         iosMain.dependencies {
-            implementation("io.ktor:ktor-client-darwin:3.6.0")
+            implementation("io.ktor:ktor-client-darwin:3.6.2")
         }
         commonTest.dependencies {
             implementation(kotlin("test"))
             implementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
-            implementation("io.ktor:ktor-client-mock:3.6.0")
+            implementation("io.ktor:ktor-client-mock:3.6.2")
         }
     }
 }
